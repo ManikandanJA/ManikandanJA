@@ -1,189 +1,192 @@
-# 👋 Hi, I'm Manikandan J.A.
+<!-- =====================================================
+     MANIKANDAN J.A. | RETRO PIXEL DEVELOPER PROFILE
+     UX: Retro Pixel + Dark Theme
+====================================================== -->
 
-### Python Full Stack Developer | Building Modern Web Applications
+<div align="center">
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2563EB&width=600&lines=Python+%7C+Django+%7C+React.js;Full+Stack+Web+Developer;Building+Practical+Web+Applications" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:06B6D4&height=200&section=header&text=MANIKANDAN%20J.A.&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Profile Header"/>
 
-<p align="left">
-  <a href="https://github.com/ManikandanJA">
-    <img src="https://img.shields.io/badge/GitHub-ManikandanJA-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/j-a-manikandan2003/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://jamani.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+PYTHON+%7C+DJANGO+%7C+REACT.JS;%3E+BUILDING+WEB+APPLICATIONS;%3E+WELCOME+TO+MY+GITHUB+WORLD!" alt="Typing Animation"/>
 
----
+<br/>
 
-## 🧑‍💻 Developer Overview
+<a href="https://github.com/ManikandanJA">
+<img src="https://img.shields.io/badge/GitHub-ManikandanJA-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/j-a-manikandan2003/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://jamani.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### About Me
-
-I'm a Python Full Stack Developer based in Chennai, India, with hands-on experience building responsive web applications and backend services.
-
-- 🎓 MCA – Completed July 2026
-- 💼 Full Stack Developer at RR IT Solutions
-- 🐍 Backend development using Python and Django
-- ⚛️ Frontend development using React.js
-- 🗄️ Database management using MySQL
-- 🔗 Interested in REST API development and scalable applications
-
-</td>
-<td width="40%" valign="top">
-
-### Quick Profile
-
-| | |
-|---|---|
-| **Role** | Python Full Stack Developer |
-| **Location** | Chennai, India |
-| **Backend** | Python, Django |
-| **Frontend** | React.js, JavaScript |
-| **Database** | MySQL |
-| **Status** | Open to opportunities |
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🛠️ Technology Stack
+## `01 // PLAYER PROFILE`
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Frontend skills"/>
-</p>
+```text
+╔══════════════════════════════════════════════╗
+║              DEVELOPER PROFILE               ║
+╠══════════════════════════════════════════════╣
+║  NAME       : MANIKANDAN J.A.                 ║
+║  ROLE       : PYTHON FULL STACK DEVELOPER     ║
+║  LOCATION   : CHENNAI, INDIA                  ║
+║  EDUCATION  : MCA - 2026                      ║
+║  EXPERIENCE : FULL STACK DEVELOPMENT          ║
+║  STATUS     : OPEN TO OPPORTUNITIES           ║
+╚══════════════════════════════════════════════╝
+```
 
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,flask" alt="Backend skills"/>
-</p>
+### `> ABOUT_ME.py`
 
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" alt="Database and tools"/>
-</p>
+I'm a Python Full Stack Developer with hands-on experience building responsive web applications and backend services.
+
+- 🐍 Backend development with Python and Django
+- ⚛️ Frontend development with React.js and JavaScript
+- 🗄️ Database operations using MySQL
+- 🔗 REST API development and integration
+- 💻 Interested in clean code and practical problem-solving
+- 🎯 Continuously learning and improving my development skills
 
 ---
 
-## 🚀 Featured Projects
+## `02 // TECH ARSENAL`
+
+### FRONTEND.EXE
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" alt="Frontend Skills"/>
+</div>
+
+### BACKEND.EXE
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=python,django,flask&theme=dark" alt="Backend Skills"/>
+</div>
+
+### DATABASE & TOOLS
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman&theme=dark" alt="Database and Tools"/>
+</div>
+
+---
+
+## `03 // MISSION LOG : PROJECTS`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Unified Campus Services Platform
+### 🎓 CAMPUS SERVICES PLATFORM
 
-**Tech:** Python · Django · React.js · MySQL
+**Tech Stack**
+`Python` `Django` `React.js` `MySQL`
 
-- Role-based Admin, Faculty and Student dashboards
+- Admin, Faculty and Student dashboards
 - Attendance and marks management
-- Assignments, events and circular management
+- Assignments and campus updates
 - Centralized campus services
 
-[View Repository →](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
+[⚡ ACCESS REPOSITORY](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚗 Rental Cars & Bikes Booking
+### 🚗 RENTAL BOOKING SYSTEM
 
-**Tech:** React.js · Vite · JavaScript
+**Tech Stack**
+`React.js` `Vite` `JavaScript`
 
 - Vehicle browsing and booking interface
 - Booking management
 - PDF booking details
-- Responsive frontend experience
+- Responsive user interface
 
-[View Repository →](https://github.com/ManikandanJA/Rental_Project_New)
+[⚡ ACCESS REPOSITORY](https://github.com/ManikandanJA/Rental_Project_New)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💰 Monthly Expense Tracker
+### 💰 EXPENSE TRACKER
 
-**Tech:** React.js · Vite · LocalStorage
+**Tech Stack**
+`React.js` `Vite` `LocalStorage`
 
 - Expense CRUD operations
 - Budget tracking
 - Search and filtering
 - Charts and dark mode
 
-[View Repository →](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
+[⚡ ACCESS REPOSITORY](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
 
 </td>
 <td width="50%" valign="top">
 
-### 📰 Fake News Prediction
+### 📰 FAKE NEWS PREDICTION
 
-**Tech:** Python · Flask · Machine Learning
+**Tech Stack**
+`Python` `Flask` `Machine Learning`
 
 - Text preprocessing
 - TF-IDF feature extraction
 - Passive Aggressive Classifier
-- News classification interface
+- News classification
 
-[View Repository →](https://github.com/ManikandanJA/FakeNews_Prediction)
+[⚡ ACCESS REPOSITORY](https://github.com/ManikandanJA/FakeNews_Prediction)
 
 </td>
 </tr>
 </table>
 
----
 
-## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ManikandanJA&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB&bg_color=FFFFFF" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManikandanJA&layout=compact&theme=default&hide_border=true&title_color=2563EB&bg_color=FFFFFF" alt="Top Languages"/>
-</p>
+## `05 // CURRENT QUESTS`
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ManikandanJA&theme=default&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub Streak"/>
-</p>
+```python
+developer = {
+    "currently_learning": [
+        "Advanced Python",
+        "Django REST Framework",
+        "React.js",
+        "MySQL & SQL",
+        "REST API Integration"
+    ],
+    "current_focus": "Building Full Stack Applications",
+    "goal": "Become a stronger Full Stack Developer"
+}
 
----
-
-## 🎯 Current Focus
-
-- Improving Python and Django backend development
-- Building React.js applications
-- Practicing REST API integration
-- Strengthening MySQL and SQL concepts
-- Learning better application architecture
+for skill in developer["currently_learning"]:
+    print(f"Leveling up: {skill} 🚀")
+```
 
 ---
 
-## 🤝 Let's Connect
+## `06 // CONNECT WITH ME`
 
-<p align="left">
-  <a href="mailto:manikandananja123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/j-a-manikandan2003/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://jamani.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>💡 Building solutions. Learning continuously. Growing as a developer.</b>
-</p>
+<a href="mailto:manikandananja123@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-<p align="center">
-  <i>Thanks for visiting my GitHub profile!</i>
-</p>
+<a href="https://www.linkedin.com/in/j-a-manikandan2003/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://jamani.netlify.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+
+<br/><br/>
+
+**`> THANKS FOR VISITING MY PROFILE!`**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=110&section=footer" width="100%" alt="Footer"/>
+
+</div>
