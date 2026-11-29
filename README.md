@@ -1,221 +1,150 @@
-<div align="center">
+# MANIKANDAN J.A.
+### Python Full Stack Developer | Building Web Applications
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:312e81&height=200&section=header&text=J.A.%20MANIKANDAN&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65" width="100%"/>
+<p align="center">
+  <b>Python · Django · React.js · JavaScript · MySQL</b>
+</p>
 
-### Building Web Applications | Python | Django | React.js
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-161b22?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
-
-</div>
+<p align="center">
+  <a href="https://github.com/ManikandanJA">GitHub</a> •
+  <a href="https://linkedin.com/in/j-a-manikandan2003">LinkedIn</a> •
+  <a href="https://jamani.netlify.app">Portfolio</a> •
+  <a href="mailto:manikandanja123@gmail.com">Email</a>
+</p>
 
 ---
 
-## 👨‍💻 Developer Overview
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### Hello! I'm Manikandan 👋
-
-Python Full Stack Developer interested in building responsive, scalable and user-friendly web applications.
+I'm Manikandan, a Python Full Stack Developer passionate about developing responsive, scalable, and user-friendly web applications.
 
 - 🎓 MCA Graduate – 2026
-- 💼 Full Stack Developer – RR IT Solutions
-- 🐍 Python & Django Backend
-- ⚛️ React.js Frontend
-- 🗄️ MySQL Database
+- 💼 Full Stack Developer at RR IT Solutions
+- 🐍 Backend Development – Python & Django
+- ⚛️ Frontend Development – React.js & JavaScript
+- 🗄️ Database – MySQL
 - 🔗 REST API Development
-- 📍 Chennai, India
+- 📍 Chennai, Tamil Nadu, India
 
-</td>
-<td width="40%" valign="top">
+I enjoy transforming ideas into practical web applications while continuously improving my development skills.
 
-### 💡 Quick Profile
+---
 
-| Area | Details |
+## ⚡ Technical Skills
+
+| Category | Technologies |
 |---|---|
-| Role | Full Stack Developer |
+| Frontend | HTML5, CSS3, JavaScript, React.js |
+| Styling | Bootstrap, Tailwind CSS |
 | Backend | Python, Django |
-| Frontend | React.js |
 | Database | MySQL |
 | API | REST API |
-| Tools | Git, Postman |
-
-</td>
-</tr>
-</table>
+| Tools | Git, GitHub, VS Code, Postman |
+| Learning | Django REST Framework, JWT Authentication |
 
 ---
 
-## ⚡ Technical Dashboard
+## 💼 Professional Experience
 
-<table>
-<tr>
-<td width="50%" align="center">
+**Full Stack Developer – RR IT Solutions**
 
-### 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" />
-
-</td>
-<td width="50%" align="center">
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=python,django,flask&theme=dark" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-</td>
-<td width="50%" align="center">
-
-### 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
-
-</td>
-</tr>
-</table>
+- Developing web application features using Python, Django and React.js.
+- Implementing CRUD operations and authentication.
+- Working with MySQL databases and SQL queries.
+- Integrating frontend components with backend APIs.
+- Using Git and GitHub for version control.
 
 ---
 
-## 🚀 Project Showcase
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🚀 Featured Projects
 
 ### 🎓 Unified Campus Services Platform
 
-A centralized college management platform.
+A centralized college management system designed to simplify academic administration.
 
-- Student, Faculty & Admin modules
-- Attendance and marks management
-- Assignments and academic updates
-- Dashboard and CRUD operations
+- Student, Faculty and Admin modules.
+- Attendance and marks management.
+- Assignment and academic updates.
+- Dashboard and CRUD operations.
 
-**Stack:** Python · Django · React.js · MySQL
+**Tech Stack:** Python · Django · React.js · MySQL
 
-[**↗ View Repository**](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
-
-</td>
-<td width="50%" valign="top">
+[View Repository](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
 
 ### 🚗 Rental Cars & Bikes Booking
 
-A responsive vehicle booking application.
+A responsive vehicle booking application with booking management functionality.
 
-- Vehicle booking interface
-- Booking management
-- Responsive UI
-- React-based frontend
+**Tech Stack:** React.js · JavaScript · HTML5 · CSS3
 
-**Stack:** React.js · JavaScript · HTML · CSS
-
-[**↗ View Repository**](https://github.com/ManikandanJA/Rental_Project_New)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[View Repository](https://github.com/ManikandanJA/Rental_Project_New)
 
 ### 💰 Monthly Expense Tracker
 
-A personal expense management application.
+A personal finance management application for tracking expenses and budgets.
 
-- Expense CRUD operations
-- Budget management
-- Search and filtering
-- Charts and reports
+**Tech Stack:** React.js · Vite · JavaScript
 
-**Stack:** React.js · Vite · JavaScript
-
-[**↗ View Repository**](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
-
-</td>
-<td width="50%" valign="top">
+[View Repository](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
 
 ### 📰 Fake News Prediction
 
-A machine learning-based news classification project.
+A machine learning application for classifying news articles.
 
-- Text processing
-- Fake news classification
-- Prediction model
+**Tech Stack:** Python · Flask · Machine Learning
 
-**Stack:** Python · Flask · Machine Learning
-
-[**↗ View Repository**](https://github.com/ManikandanJA/FakeNews_Prediction)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[View Repository](https://github.com/ManikandanJA/FakeNews_Prediction)
 
 ### 🔐 RBAC Employee Management
 
-Role-based employee management application.
+An employee management application with role-based access control.
 
-- Role-based access management
-- Employee management
+**Tech Stack:** Python · Django · MySQL
 
-**Stack:** Python · Django · MySQL
-
-[**↗ View Repository**](https://github.com/ManikandanJA/RBAC_Employee_Management)
-
-</td>
-<td width="50%" valign="top">
+[View Repository](https://github.com/ManikandanJA/RBAC_Employee_Management)
 
 ### 🏙️ CivicFix
 
-A Python-based civic issue project.
+A Python-based civic issue reporting project.
 
-**Stack:** Python
+**Tech Stack:** Python
 
-[**↗ View Repository**](https://github.com/ManikandanJA/civicfix)
-
-</td>
-</tr>
-</table>
+[View Repository](https://github.com/ManikandanJA/civicfix)
 
 ---
 
+## 🎯 Currently Working On
 
-
-## 🎯 Current Focus
-
-- Building Python Full Stack applications
-- Improving Django REST Framework
-- Learning advanced React.js concepts
-- Practicing SQL and Python problem-solving
-- Exploring JWT authentication
+- Building Python Full Stack applications.
+- Improving Django REST Framework.
+- Learning advanced React.js concepts.
+- Practicing Python and SQL problem-solving.
+- Implementing JWT authentication.
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ManikandanJA&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManikandanJA&layout=compact&theme=transparent&hide_border=true" height="165" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ManikandanJA&theme=transparent&hide_border=true" width="70%" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
+## 🤝 Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:manikandan​ja123@gmail.com)
+I'm interested in connecting with developers, collaborating on projects, and exploring software development opportunities.
 
-### 💻 Think • Build • Develop • Innovate
+- 💼 [LinkedIn](https://linkedin.com/in/j-a-manikandan2003)
+- 🌐 [Portfolio](https://jamani.netlify.app)
+- 💻 [GitHub](https://github.com/ManikandanJA)
+- 📧 [Email](mailto:manikandanja123@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:172554,100:101827&height=110&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <b>Think. Build. Develop. Innovate.</b>
+</p>
