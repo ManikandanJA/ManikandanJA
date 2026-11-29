@@ -37,7 +37,7 @@
 - 💼 Full Stack Developer
 - 🏢 RR IT Solutions
 - 📍 Chennai, Tamil Nadu, India
-- 🚀 Interested in Web Development
+- 🚀 Interested in FullStack Development
 
 </td>
 <td width="50%" valign="top">
@@ -279,22 +279,7 @@ A Python-based civic issue reporting project.
 
 ---
 
-## ◈ GITHUB ANALYTICS
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ManikandanJA&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManikandanJA&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=ManikandanJA&theme=tokyonight&hide_border=true" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManikandanJA&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
 
 ---
 
