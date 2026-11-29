@@ -1,60 +1,95 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:00c6ff&height=220&section=header&text=MANIKANDAN%20J.A.&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:312e81&height=200&section=header&text=J.A.%20MANIKANDAN&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65" width="100%"/>
 
-# 👋 Hi, I'm Manikandan!
+### Building Web Applications | Python | Django | React.js
 
-### 🐍 Python Full Stack Developer
-
-Building responsive, scalable and user-friendly web applications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
-[![Portfolio](https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manikandan​ja123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-161b22?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Developer Overview
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### Hello! I'm Manikandan 👋
+
+Python Full Stack Developer interested in building responsive, scalable and user-friendly web applications.
 
 - 🎓 MCA Graduate – 2026
-- 💼 Full Stack Developer at RR IT Solutions
-- 🐍 Backend Development using Python & Django
-- ⚛️ Frontend Development using React.js
-- 🗄️ Database Management using MySQL
-- 🔗 Building REST APIs
-- 🚀 Passionate about developing real-world applications
-- 📍 Chennai, Tamil Nadu, India
+- 💼 Full Stack Developer – RR IT Solutions
+- 🐍 Python & Django Backend
+- ⚛️ React.js Frontend
+- 🗄️ MySQL Database
+- 🔗 REST API Development
+- 📍 Chennai, India
+
+</td>
+<td width="40%" valign="top">
+
+### 💡 Quick Profile
+
+| Area | Details |
+|---|---|
+| Role | Full Stack Developer |
+| Backend | Python, Django |
+| Frontend | React.js |
+| Database | MySQL |
+| API | REST API |
+| Tools | Git, Postman |
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚡ My Tech Stack
+## ⚡ Technical Dashboard
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
 
-### 🎨 Frontend Development
+### 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" />
 
-### 🐍 Backend Development
+</td>
+<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,flask" />
+### ⚙️ Backend
+
+<img src="https://skillicons.dev/icons?i=python,django,flask&theme=dark" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 
 ### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-### 🔧 Tools & Technologies
+</td>
+<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+### 🛠️ Tools
 
-</div>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Project Showcase
 
 <table>
 <tr>
@@ -62,32 +97,32 @@ Building responsive, scalable and user-friendly web applications.
 
 ### 🎓 Unified Campus Services Platform
 
-A centralized college management application.
+A centralized college management platform.
 
 - Student, Faculty & Admin modules
 - Attendance and marks management
-- Assignment management
-- Academic updates and dashboards
+- Assignments and academic updates
+- Dashboard and CRUD operations
 
-**Technologies:** Python, Django, React.js, MySQL
+**Stack:** Python · Django · React.js · MySQL
 
-[![View Project](https://img.shields.io/badge/View_Project-667eea?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
+[**↗ View Repository**](https://github.com/ManikandanJA/Unified_Campus_Services_Platform)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🚗 Rental Cars & Bikes Booking
 
-A vehicle booking web application.
+A responsive vehicle booking application.
 
 - Vehicle booking interface
 - Booking management
-- Responsive frontend
-- User-friendly design
+- Responsive UI
+- React-based frontend
 
-**Technologies:** React.js, JavaScript, HTML, CSS
+**Stack:** React.js · JavaScript · HTML · CSS
 
-[![View Project](https://img.shields.io/badge/View_Project-764ba2?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/Rental_Project_New)
+[**↗ View Repository**](https://github.com/ManikandanJA/Rental_Project_New)
 
 </td>
 </tr>
@@ -103,24 +138,24 @@ A personal expense management application.
 - Search and filtering
 - Charts and reports
 
-**Technologies:** React.js, Vite, JavaScript
+**Stack:** React.js · Vite · JavaScript
 
-[![View Project](https://img.shields.io/badge/View_Project-667eea?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
+[**↗ View Repository**](https://github.com/ManikandanJA/Monthly_Expensive_Tacker)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📰 Fake News Prediction
 
-A machine learning-based news classification application.
+A machine learning-based news classification project.
 
-- Fake news classification
 - Text processing
-- Prediction using ML model
+- Fake news classification
+- Prediction model
 
-**Technologies:** Python, Flask, Machine Learning
+**Stack:** Python · Flask · Machine Learning
 
-[![View Project](https://img.shields.io/badge/View_Project-764ba2?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/FakeNews_Prediction)
+[**↗ View Repository**](https://github.com/ManikandanJA/FakeNews_Prediction)
 
 </td>
 </tr>
@@ -129,14 +164,14 @@ A machine learning-based news classification application.
 
 ### 🔐 RBAC Employee Management
 
-An employee management application with role-based access control.
+Role-based employee management application.
 
 - Role-based access management
 - Employee management
 
-**Technologies:** Python, Django, MySQL
+**Stack:** Python · Django · MySQL
 
-[![View Project](https://img.shields.io/badge/View_Project-667eea?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/RBAC_Employee_Management)
+[**↗ View Repository**](https://github.com/ManikandanJA/RBAC_Employee_Management)
 
 </td>
 <td width="50%" valign="top">
@@ -145,9 +180,9 @@ An employee management application with role-based access control.
 
 A Python-based civic issue project.
 
-**Technologies:** Python
+**Stack:** Python
 
-[![View Project](https://img.shields.io/badge/View_Project-764ba2?style=for-the-badge&logo=github)](https://github.com/ManikandanJA/civicfix)
+[**↗ View Repository**](https://github.com/ManikandanJA/civicfix)
 
 </td>
 </tr>
@@ -155,47 +190,46 @@ A Python-based civic issue project.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Analytics Dashboard
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ManikandanJA&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ManikandanJA&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManikandanJA&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManikandanJA&layout=compact&theme=github_dark&hide_border=true" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ManikandanJA&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=ManikandanJA&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎯 Currently Learning & Improving
+## 🎯 Current Focus
 
-- Python Programming
-- Django REST Framework
-- React.js & JavaScript
-- MySQL & SQL Queries
-- JWT Authentication
-- Full Stack Application Development
+- Building Python Full Stack applications
+- Improving Django REST Framework
+- Learning advanced React.js concepts
+- Practicing SQL and Python problem-solving
+- Exploring JWT authentication
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/j-a-manikandan2003/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-764ba2?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=for-the-badge&logo=googlechrome)](https://jamani.netlify.app)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github)](https://github.com/ManikandanJA)
 
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:manikandan​ja123@gmail.com)
 
-### 💜 Code • Build • Learn • Grow
+### 💻 Think • Build • Develop • Innovate
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:764ba2,100:667eea&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:172554,100:101827&height=110&section=footer" width="100%"/>
 
 </div>
